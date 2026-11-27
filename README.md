@@ -63,7 +63,7 @@ Each report outlines the lab objectives, environment setup, tools utilized, exec
 
 ## 📬 Connect With Me
 * **GitHub:** [@Abdalaziz-Altrkawi](https://github.com)
-* **TryHackMe:** [Abdalaziz9](https://tryhackme.com) *(Update with your exact profile link)*
+* **TryHackMe:** [Abdalaziz9](https://tryhackme.com) 
 
 ---
 *Disclaimer: All labs and penetration testing tasks documented in this repository were conducted in isolated, authorized virtual environments strictly for educational and professional development purposes.*
